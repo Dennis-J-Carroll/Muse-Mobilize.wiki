@@ -1,0 +1,3 @@
+Welcome to the Muse-Mobilize Wiki!
+
+This tool has proven to be my most engaging project whenever I get back to my keyboard. I am satisfied with the look, and I am continuously working on improving the feel and formatting of this app. I want to eventually tackle customizable exports, giving users a chance to truly organize how their project is displayed. For myself, I also want to expand the 'Decks' command and create a theme button, where users can create and save themes they like.
